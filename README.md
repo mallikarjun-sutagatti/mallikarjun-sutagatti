@@ -1,21 +1,83 @@
-# 💫 About Me:
-I'm Passionate Software Engineer
+# Hi there! I'm Mallikarjun Sutagatti 👋
 
+### 🎓 BCA Graduate | Aspiring Software Engineer | Python & Java Developer
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:) 
+I'm a Computer Applications graduate from **P.C. Jabin Science College, Hubli**, affiliated with **Karnatak University, Dharwad, India**.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=flat&logo=apache-tomcat&logoColor=black) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Mallikarjun222&theme=jolly&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Mallikarjun222&theme=jolly&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Mallikarjun222&theme=jolly&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I am passionate about software engineering, backend development, and building practical applications that solve real-world problems. I enjoy learning new technologies and improving my programming skills through hands-on projects.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Mallikarjun222&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### 👨‍💻 About Me
+
+- 🎓 Graduated with a Bachelor of Computer Applications (BCA) in 2025.
+- 💻 Interested in Software Engineering, Computer Science, and Web Development.
+- 🌱 Currently improving my skills in Python, Java, Flask, databases, and Git.
+- 🛠️ Building and documenting projects to strengthen my software development portfolio.
+- 🎯 Goal: Pursue a master's degree in Germany and develop a career in software engineering.
+- 📍 Based in Karnataka, India.
+
+### 🛠️ Technical Skills
+
+**Programming Languages:** Python, Java, C, SQL
+
+**Web Development:** HTML, CSS, Full-Stack Web Development
+
+**Frameworks & Technologies:** Flask, Java Web Technologies
+
+**Databases:** SQLite, DBMS Concepts
+
+**Developer Tools:** Git, GitHub, Visual Studio Code
+
+**Core Computer Science:** Data Structures, Algorithms, Object-Oriented Programming, Software Engineering, Computer Networks
+
+### 🚀 Featured Projects
+
+#### 1. Outcome Based Education System (OBE)
+
+**Technologies:** Python, Flask, SQLite, HTML, CSS
+
+A web-based academic management prototype designed to help organize course information, fictional student records, marks, and simplified outcome-attainment calculations.
+
+- Built a Flask-based backend.
+- Integrated SQLite for local data management.
+- Developed web pages for managing and displaying academic information.
+- Implemented simplified course-outcome calculations.
+
+🔗 [View Project on GitHub](https://github.com/mallikarjun-sutagatti/obe-system-final)
+
+#### 2. Hospital Management System
+
+**Technologies:** Java, Advanced Java
+
+An academic project focused on organizing hospital-related operations, records, and information management using Java technologies.
+
+#### 3. E-Commerce Website
+
+**Technologies:** Web Development
+
+An academic web development project focused on designing an online shopping experience and understanding full-stack application development.
+
+### 📚 Currently Learning
+
+- Backend development with Python and Flask
+- Java programming and object-oriented design
+- Database design and SQL
+- Git and GitHub workflows
+- Software engineering best practices
+- Building, testing, and documenting applications
+
+### 🎯 My Goals
+
+My goal is to become a skilled software engineer with strong foundations in programming, problem-solving, and software design.
+
+I'm working toward higher studies in Computer Science or Software Engineering in Germany while developing a portfolio of practical, well-documented projects.
+
+### 🤝 Let's Connect
+
+I'm interested in learning, collaborating on beginner-friendly open-source projects, and connecting with fellow developers.
+
+Explore my repositories and follow my development journey!
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Mallikarjun222&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+*Thanks for visiting my GitHub profile!*
+:::
