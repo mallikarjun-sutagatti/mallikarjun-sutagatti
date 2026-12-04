@@ -71,12 +71,11 @@ My goal is to become a skilled software engineer with strong foundations in prog
 
 I'm working toward higher studies in Computer Science or Software Engineering in Germany while developing a portfolio of practical, well-documented projects.
 
-### 🤝 Let's Connect
+## 🌐 Lets Connect with Me
 
-I'm interested in learning, collaborating on beginner-friendly open-source projects, and connecting with fellow developers.
+Connect with me on LinkedIn for professional networking, technical collaboration, and opportunities in Software Engineering and Computer Science.
 
-Explore my repositories and follow my development journey!
-
+[LinkedIn Profile](https://www.linkedin.com/in/mallikarjun-sutagatti-7bb18238a/)
 ---
 
 *Thanks for visiting my GitHub profile!*
